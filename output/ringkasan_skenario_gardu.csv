@@ -1,0 +1,6 @@
+Jumlah Gardu,Total Kendaraan,Rata-rata Waktu Tunggu (dtk),Median Waktu Tunggu (dtk),Persentil-95 Waktu Tunggu (dtk),Maksimum Waktu Tunggu (dtk),Maksimum Panjang Antrean,Tanpa Antre (%),Tunggu > 30 Detik (%),Utilisasi Gardu (%)
+2,41205,0.67,0.0,3.74,48.55,8,86.76,0.12,21.99
+3,41205,0.07,0.0,0.0,28.88,4,97.48,0.0,14.66
+4,41205,0.01,0.0,0.0,6.79,2,99.62,0.0,11.0
+5,41205,0.0,0.0,0.0,2.2,1,99.97,0.0,8.8
+6,41205,0.0,0.0,0.0,1.6,0,100.0,0.0,7.33
